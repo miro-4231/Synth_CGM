@@ -9,7 +9,7 @@ AdverseEventOnly:bool = True
 
 device = "cuda" if is_available() else "cpu"
 
-model:VAE = load_vae(VAE, "models\\best_vae.pt", device, input_shape=(1, 128), latent_dim=24,)
+model:VAE = load_vae(VAE, "models\\best_vae.pt", device, input_shape=(1, 128), latent_dim=64,)
 
 def sample_by_batch_vae(device, num_samples:int, batch_size: int = 1024): 
     

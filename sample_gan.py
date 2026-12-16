@@ -8,9 +8,9 @@ device = "cuda" if is_available() else "cpu"
 PH = 8
 
 HypoTreshold:int = 70
-AdverseEventOnly:bool = True
+AdverseEventOnly:bool = False
 
-model = load_gan(Generator1D, "models\\dcgan_G.pt", device, z_dim=16, signal_length=128)
+model = load_gan(Generator1D, "models\\best_G.pt", device, z_dim=16, signal_length=128)
 
 def sample_by_batch_gan(device, num_samples:int, batch_size: int = 1024): 
     

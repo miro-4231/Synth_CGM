@@ -6,7 +6,7 @@ from tqdm import tqdm
 PH = 8
 
 HypoTreshold:int = 70
-AdverseEventOnly:bool = True
+AdverseEventOnly:bool = False
 
 device = "cuda" if is_available() else "cpu"
 
